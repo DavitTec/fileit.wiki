@@ -33,7 +33,7 @@ Ideally, in a multi-user environment,
 ## First overview
 Base design
 
-![overview0.1](Mind%20Map.jpg)
+![overview0.1](https://github.com/DavitTec/fileme/blob/master/src/fileme-map-root.jpg)
 
 
 https://miro.com/app/board/uXjVOYARwFE=/
