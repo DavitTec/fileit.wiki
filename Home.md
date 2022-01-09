@@ -1,4 +1,4 @@
-Welcome to the DavitTec **[fileme](https://github.com/DavitTec/FileIT)** wiki!
+Welcome to the DavitTec **[FileIT](https://github.com/DavitTec/FileIT)** wiki!
 
 # Preface
 
