@@ -18,7 +18,7 @@ Other issues to consider are to create flexibility for different cultures and la
 
 HERE, we present one option that may be useful for both single or multi-user/corporate.
 
-We have considered a few real case examples, please read [Case Studies](https://github.com/DavitTec/fileme/wiki/Case-Studies) for further information.
+We have considered a few real case examples, please read [Case Studies](https://github.com/DavitTec/FileIT/wiki/Case-Studies) for further information.
 
 Can we develop a filing system protocol that is semi-automatic and transparent?
 
